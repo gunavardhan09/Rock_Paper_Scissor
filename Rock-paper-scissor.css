@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(25, 25, 25);
+    color: white;
+    font-family: Arial;
+}
+
+.pc-1 {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.bc-1 {
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    border: 3px solid white;
+    cursor: pointer;
+    background-color: transparent;
+    margin-right: 10px;
+}
+
+.ic-1 {
+    height: 50px;
+}
+
+.pc-2 {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.ic-1 {
+    height: 40px;
+}
+
+.pc-3 {
+    margin-top: 50px;
+}
+
+.bc-2 {
+    font-size: 12px;
+    padding: 5px 12px;
+    border: none;
+    cursor: pointer;
+}
