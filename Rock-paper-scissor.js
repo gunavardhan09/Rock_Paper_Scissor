@@ -7,17 +7,17 @@ update();
 function rps(move) {
   let cp = fun();
   let r = "";
-  if (move === "Rock") {
-    if (cp === "Rock") r = "Tie.";
-    else if (cp === "Paper") r = "You lose.";
+  if (move === "rock") {
+    if (cp === "rock") r = "Tie.";
+    else if (cp === "paper") r = "You lose.";
     else r = "You won.";
-  } else if (move === "Paper") {
-    if (cp === "Rock") r = "You won.";
-    else if (cp === "Paper") r = "Tie.";
+  } else if (move === "paper") {
+    if (cp === "rock") r = "You won.";
+    else if (cp === "paper") r = "Tie.";
     else r = "You lose.";
   } else {
-    if (cp === "Rock") r = "You lose.";
-    else if (cp === "Paper") r = "You won.";
+    if (cp === "rock") r = "You lose.";
+    else if (cp === "paper") r = "You won.";
     else r = "Tie.";
   }
   if (r === "You won.") obj.wins++;
@@ -37,9 +37,9 @@ function fun() {
   let n = Math.random();
 
   let m = "";
-  if (n >= 0 && n < 1 / 3) m = "Rock";
-  else if (n >= 1 / 3 && n < 2 / 3) m = "Paper";
-  else m = "Scissor";
+  if (n >= 0 && n < 1 / 3) m = "rock";
+  else if (n >= 1 / 3 && n < 2 / 3) m = "paper";
+  else m = "scissor";
 
   return m;
 }
